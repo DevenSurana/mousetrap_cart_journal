@@ -23,7 +23,7 @@ def main():
             print()
 
             print(BASE_DIR)
-            md_file = Path(BASE_DIR/"Day1/Day 1.md").resolve()
+            md_file = Path(BASE_DIR/"Day1/Day1Journal.md").resolve()
             md_text = md_file.read_text(encoding="utf-8")
             console.print(Markdown(md_text))
 
